@@ -85,7 +85,8 @@
 		"@tiptap/extension-ordered-list": "3.20.2",
 		"@tiptap/extension-paragraph": "3.20.2",
 		"@tiptap/extension-strike": "3.20.2",
-		"@tiptap/extension-text": "3.20.2"
+		"@tiptap/extension-text": "3.20.2",
+		"path-to-regexp@>=8.0.0 <8.4.0": "^8.4.0"
 	},
 	"devDependencies": {
 		"@cloudflare/vite-plugin": "^1.34.0",
